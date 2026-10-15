@@ -7,7 +7,7 @@ Regarding compensation, I am flexible and open to a competitive market rate that
 
 ## Common Questions
 * Tell me about yourself?
-* Tell me about your most impactful project?
+* Tell me about your favorite/most impactful project?
 * Tell me about conflict?
 
 ___
