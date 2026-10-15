@@ -5,6 +5,11 @@
 Regarding compensation, I am flexible and open to a competitive market rate that aligns with the scope of the role, benefits, and commission structure. I look forward to discussing this further during an interview.
 </details>
 
+## Common Questions
+* Tell me about yourself?
+* Tell me about your most impactful project?
+* Tell me about conflict?
+
 ___
 <details>
 <summary><b>AAA</b></summary>
