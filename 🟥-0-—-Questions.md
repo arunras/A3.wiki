@@ -9,6 +9,7 @@ Regarding compensation, I am flexible and open to a competitive market rate that
 * Tell me about yourself?
 * Tell me about your favorite/most impactful project?
 * Tell me about conflict?
+* Do you have any questions?
 
 ___
 <details>
